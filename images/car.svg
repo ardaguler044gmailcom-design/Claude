@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Masin şəkli">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5ee7df"/>
+      <stop offset="1" stop-color="#b490ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <!-- Yol -->
+  <rect x="0" y="270" width="640" height="90" fill="#333"/>
+  <rect x="0" y="312" width="640" height="4" fill="#ddd" opacity=".6"/>
+  <!-- Gövdə -->
+  <path d="M120 230 L170 160 Q180 146 200 146 L410 146 Q430 146 445 162 L520 200 Q540 206 540 228 L540 250 L120 250 Z" fill="#e63946"/>
+  <!-- Pəncərələr -->
+  <path d="M190 166 L230 166 L230 200 L160 200 Z" fill="#a8dadc"/>
+  <path d="M245 166 L345 166 L345 200 L245 200 Z" fill="#a8dadc"/>
+  <path d="M360 166 L410 166 Q420 166 428 174 L445 200 L360 200 Z" fill="#a8dadc"/>
+  <!-- Qapı xətləri -->
+  <line x1="238" y1="166" x2="238" y2="250" stroke="#9d0208" stroke-width="3"/>
+  <line x1="352" y1="166" x2="352" y2="250" stroke="#9d0208" stroke-width="3"/>
+  <!-- Faralar -->
+  <rect x="528" y="210" width="14" height="10" rx="3" fill="#ffd60a"/>
+  <rect x="118" y="214" width="8" height="8" rx="2" fill="#f77f00"/>
+  <!-- Təkərlər -->
+  <circle cx="210" cy="252" r="40" fill="#111"/>
+  <circle cx="210" cy="252" r="18" fill="#bbb"/>
+  <circle cx="450" cy="252" r="40" fill="#111"/>
+  <circle cx="450" cy="252" r="18" fill="#bbb"/>
+</svg>

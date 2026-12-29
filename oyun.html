@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maşın futbolu</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/oyun.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="oyun.html" class="active">Oyun</a>
+    <button class="theme-toggle" id="themeToggle" type="button">Light mode</button>
+  </nav>
+
+  <main class="oyun-main">
+    <section id="lobby" class="lobby">
+      <h1>Maşın futbolu</h1>
+      <p class="lead">Topu rəqibin qapısına vurun. 5 qola ilk çatan qalib gəlir.</p>
+
+      <div class="panel">
+        <label>Adınız <input id="ad1" maxlength="16" placeholder="Məsələn: Ilqar"></label>
+        <label>Maşın nömrəsi <input id="num1" maxlength="10" placeholder="Məsələn: 10-AA-001"></label>
+
+        <div id="hostBox" class="row">
+          <button id="btnQur" type="button">Oyun qur (link al)</button>
+        </div>
+
+        <div id="linkBox" class="link-box" hidden>
+          <p>Bu linki rəqibinizə göndərin:</p>
+          <div class="row">
+            <input id="link" readonly>
+            <button id="btnKopya" type="button">Kopyala</button>
+          </div>
+          <p class="hint">Rəqib qoşulana qədər gözləyin...</p>
+        </div>
+
+        <div id="joinBox" class="row" hidden>
+          <button id="btnQosul" type="button">Qoşul</button>
+        </div>
+
+        <div class="row">
+          <button id="btnLocal" type="button">Bir kompüterdə oyna</button>
+        </div>
+        <div id="local2" hidden>
+          <label>2-ci oyunçunun adı <input id="ad2" maxlength="16"></label>
+          <label>2-ci oyunçunun maşın nömrəsi <input id="num2" maxlength="10"></label>
+          <div class="row"><button id="btnLocalBasla" type="button">Başla</button></div>
+        </div>
+      </div>
+      <p id="lobbyMsg" class="msg"></p>
+    </section>
+
+    <section id="oyun" class="oyun" hidden>
+      <div id="hud" class="hud"></div>
+      <div id="sahne" class="sahne">
+        <div id="msg" class="overlay" hidden></div>
+      </div>
+      <div id="touch" class="touch">
+        <button data-k="u" type="button">▲</button>
+        <div class="touch-row">
+          <button data-k="l" type="button">◀</button>
+          <button data-k="d" type="button">▼</button>
+          <button data-k="r" type="button">▶</button>
+        </div>
+      </div>
+      <div class="row">
+        <button id="btnYeni" type="button" hidden>Yenidən</button>
+        <button id="btnGeri" type="button">Lobbiyə qayıt</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/three@0.149.0/build/three.min.js"></script>
+  <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+  <script src="js/sebeke.js"></script>
+  <script src="js/oyun.js"></script>
+</body>
+</html>

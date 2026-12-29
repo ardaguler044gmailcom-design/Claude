@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ana Sayfa</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="#ana" data-route="ana">Ana Sayfa</a>
+    <a href="#haqqinda" data-route="haqqinda">Haqqında</a>
+    <a href="#galeri" data-route="galeri">Galeri</a>
+    <a href="oyun.html">Oyun</a>
+    <button class="theme-toggle" id="themeToggle" type="button">Light mode</button>
+  </nav>
+
+  <main>
+    <section id="ana" class="page">
+      <h1>Merhaba Dünya</h1>
+      <p>Bu, ana sayfadır.</p>
+      <img class="car-img" src="images/car.svg" alt="Masin şəkli" width="640" height="360">
+    </section>
+
+    <section id="haqqinda" class="page">
+      <h1>Haqqında</h1>
+      <p>Bu sayfa tek sayfalık uygulamanın (SPA) hakkında bölümüdür. Sayfa yenilenmeden, adres çubuğundaki #haqqinda ile gezinilir.</p>
+    </section>
+
+    <section id="galeri" class="page">
+      <h1>Galeri</h1>
+      <div class="carousel" id="carousel">
+        <div class="carousel-track">
+        <figure class="slide">
+          <div class="tile" style="background: linear-gradient(135deg, #f6d365, #fda085);"></div>
+          <figcaption>Gün batımı</figcaption>
+        </figure>
+        <figure class="slide">
+          <div class="tile" style="background: linear-gradient(135deg, #84fab0, #8fd3f4);"></div>
+          <figcaption>Yeşil vadi</figcaption>
+        </figure>
+        <figure class="slide">
+          <div class="tile" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);"></div>
+          <figcaption>Mor gökyüzü</figcaption>
+        </figure>
+        <figure class="slide">
+          <div class="tile" style="background: linear-gradient(135deg, #5ee7df, #b490ca);"></div>
+          <figcaption>Okyanus</figcaption>
+        </figure>
+        <figure class="slide">
+          <div class="tile" style="background: linear-gradient(135deg, #ffecd2, #fcb69f);"></div>
+          <figcaption>Çöl</figcaption>
+        </figure>
+        <figure class="slide">
+          <div class="tile" style="background: linear-gradient(135deg, #43cea2, #185a9d);"></div>
+          <figcaption>Gece deniz</figcaption>
+        </figure>
+        </div>
+        <button class="prev" aria-label="Önceki">‹</button>
+        <button class="next" aria-label="Sonraki">›</button>
+        <div class="dots"></div>
+      </div>
+    </section>
+
+    <section id="bulunamadi" class="page">
+      <h1>Sayfa bulunamadı</h1>
+      <p><a href="#ana">Ana sayfaya dön</a></p>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

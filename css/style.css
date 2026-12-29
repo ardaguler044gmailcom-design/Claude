@@ -1,0 +1,51 @@
+/* Temalar: varsayılan dark, <html data-theme="light"> ilə light */
+:root,
+[data-theme="dark"] {
+  --bg: #000;
+  --text: #eee;
+  --nav-bg: #333;
+  --nav-text: #fff;
+  --card-bg: #1a1a1a;
+  --shadow: 0 1px 3px rgba(255,255,255,.08);
+  --dot: #555;
+  --dot-active: #ddd;
+}
+
+[data-theme="light"] {
+  --bg: #fafafa;
+  --text: #222;
+  --nav-bg: #ddd;
+  --nav-text: #222;
+  --card-bg: #fff;
+  --shadow: 0 1px 3px rgba(0,0,0,.15);
+  --dot: #bbb;
+  --dot-active: #333;
+}
+
+body { font-family: system-ui, sans-serif; margin: 0; color: var(--text); background: var(--bg); transition: background .3s, color .3s; }
+nav { background: var(--nav-bg); padding: 12px 24px; display: flex; align-items: center; }
+nav a { color: var(--nav-text); text-decoration: none; margin-right: 16px; }
+nav a:hover, nav a.active { text-decoration: underline; }
+main { max-width: 720px; margin: 0 auto; padding: 24px; }
+.car-img { display: block; width: 100%; max-width: 640px; height: auto; border-radius: 8px; box-shadow: var(--shadow); margin-top: 16px; }
+.page { display: none; }
+.page.active { display: block; }
+
+.theme-toggle { margin-left: auto; margin-right: 0; background: none; border: 1px solid var(--nav-text); color: var(--nav-text); border-radius: 16px; padding: 4px 12px; cursor: pointer; font-size: 14px; }
+.theme-toggle:hover { text-decoration: underline; }
+
+/* Karusel */
+.carousel { position: relative; overflow: hidden; border-radius: 8px; box-shadow: var(--shadow); background: var(--card-bg); }
+.carousel-track { display: flex; transition: transform .4s ease; }
+.slide { flex: 0 0 100%; margin: 0; }
+.slide .tile { height: 320px; }
+.slide figcaption { padding: 10px 14px; font-size: 14px; text-align: center; }
+
+.carousel button { position: absolute; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; border: none; border-radius: 50%; background: rgba(0,0,0,.45); color: #fff; font-size: 24px; line-height: 1; cursor: pointer; }
+.carousel button:hover { background: rgba(0,0,0,.7); }
+.carousel .prev { left: 10px; }
+.carousel .next { right: 10px; }
+
+.dots { display: flex; justify-content: center; gap: 8px; padding: 10px 0; }
+.dots button { width: 10px; height: 10px; padding: 0; border: none; border-radius: 50%; background: var(--dot); cursor: pointer; }
+.dots button.active { background: var(--dot-active); }
